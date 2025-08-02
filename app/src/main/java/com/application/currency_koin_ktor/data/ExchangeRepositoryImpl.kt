@@ -18,7 +18,7 @@ class ExchangeRepositoryImpl(
     private val tag = "ExchangeRepositoryImpl: "
 
     private val baseUrl = "https://v6.exchangerate-api.com/v6"
-    private val apiKey = "78e5d32798416a62a15ccca3"
+    private val apiKey = ""
 
     override suspend fun convert(
         fromCurrency: String, toCurrency: String, amount: Double
